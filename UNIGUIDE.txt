@@ -1,0 +1,1717 @@
+home page:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniGuide</title>
+    <link rel="style" href="uniguide.css">
+    <style>
+        ul.up{
+            text-align: center;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        div {
+            display: flex;
+            align-items: center;
+        }
+
+        header {
+            margin-right: 10px; /* Adjust margin as needed */
+        }
+
+        .name h1 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            color:white;
+        }
+
+        body{
+            background-color: black;
+            width: 100%;
+        }
+        .slideshow-container {
+            
+            position: absolute;
+            margin: auto;
+            text-align: center;
+        }
+
+        .aboutus-container{
+            text-align: left;
+
+        }
+        h1{
+            text-align: center;
+            color: white;
+            font-size:xx-large;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .mySlides {
+            display: none;
+        }
+
+        div {
+            width: 100%;
+        }
+        .logo-img {
+            position: absolute;
+            top: 50px;
+            float:left;
+
+        }
+        header{
+            background-color: cornsilk;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            background-color:black;
+            color: #fff;
+            padding: 10px;
+        
+        }
+
+        nav {
+            background-color:bisque;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color:white;
+            text-align: right;
+        }
+
+        p {
+            color:#fff;
+            line-height: 1.5;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+        #logo {
+            position: absolute;
+            top: 10px; 
+            left: 10px; 
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div>
+        <div>
+            <header><img src="LOGOSSSS.jpg" width="250px" height="250px"></header>
+        </div>
+    <div class="name">
+    <h1>UNIGUIDE</h1>
+    </div>
+    </div>
+    
+    <ul id="up">
+        <center>
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="college.html">Colleges</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#aboutus-container">About</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+    </center>
+    </ul>
+    <main>
+        
+        
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <img src="harvard.png" alt="Slide 1" >
+            </div>
+
+            <div class="mySlides fade">
+                <img src="yale.png" alt="Slide 2">
+            </div>
+
+            <div class="mySlides fade">
+                <img src="princeton.png" alt="Slide 3">
+            </div>
+            
+            <div class="mySlides fade">
+                <img src="cornell.png" alt="Slide 1">
+            </div>
+            <div class="mySlides fade">
+                <img src="penn.png" alt="Slide 1">
+            </div>
+            
+            <div class="mySlides fade">
+                <img src="mit.png" alt="Slide 1">
+            </div>
+
+            <div class="aboutus-container" id="aboutus-container">
+            <p><i><b>ABOUT US</b></i><br>
+                Welcome to Uniguide, where we are dedicated to helping aspiring 
+               students achieve their goals of pursuing a master's degree. Our mission 
+               is to provide comprehensive guidance and resources for university entrance 
+               exam preparation, insights about various universities, and assistance throughout
+               the admission process.At UniGuide, we understand that the journey to 
+               pursuing higher education can be challenging, and we are here to make that journey 
+               smoother for you. Whether you're preparing for entrance exams, seeking information 
+               about universities, or navigating the admission process, our platform is designed to 
+               support you at every step.
+               Our team of experts is committed to providing accurate and up-to-date information 
+               about university programs, admission requirements, and exam preparation strategies. 
+               We believe in empowering students with the knowledge and resources they need to make 
+               informed decisions about their academic futures.Explore our services, 
+               take advantage of our exam preparation resources, and let us guide you on the 
+               path to success. Your educational journey begins here at uniguide!</p>
+        
+            </div>
+    </main>
+
+
+
+    
+
+    <script>
+
+
+        var slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            var i;
+            var slides = document.getElementsByClassName("mySlides");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 3000); 
+        }
+    </script>
+    
+</body>
+</html>
+
+
+COLLEGE:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universities</title>
+    <style>
+        header{
+            background-color:cornsilk;
+            color: blueviolet;
+        }
+        body{
+            background-color: lightcyan;
+        }
+        p{
+            font-size:x-large;
+        }
+        main{
+            text-align: center;
+            background-color: lavenderblush;
+            color:fuchsia;
+            font-size:larger;
+            
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <center><h1>Ivy League Universities</h1></center> 
+    </header>
+    <main>
+         <a href="stanford.html">Stanford University</a> | <a href="columbia.html">Columbia University</a> |
+          <a href="cornell.html">Cornell University</a> | <a href="mit.html">MIT</a> | 
+          <a href="harvard.html">Harvard University</a> | <a href="penn.html">University of Pennsylvania</a>|
+          <a href="princeton.html">Princeton University</a> | <a href="yale.html">Yale University</a>
+    </main>
+    <p>The Ivy League is a group of eight private universities in the United States known for their prestigious academic reputation, selective admissions, and historical significance. The Ivy League universities are:
+
+        1. Stanford University <br>
+        2. Columbia University<br>
+        3. Cornell University<br>
+        4.  Massachusetts Institute of Technology<br>
+        5. Harvard University<br>
+        6. University of Pennsylvania<br>
+        7. Princeton University<br>
+        8. Yale University<br><br><br>
+        
+        Reasons someone might aspire to attend an Ivy League university include:<br>
+        
+        1. <i>Academic Excellence</i>: Ivy League schools are renowned for their rigorous academic programs, world-class faculty, and cutting-edge research opportunities.<br>
+        
+        2. <i>Networking Opportunities</i>: These universities boast extensive alumni networks, providing valuable connections and opportunities for career advancement.<br>
+        
+        3. <i>Prestige and Reputation</i>: An Ivy League education is often associated with prestige and a strong reputation, which can open doors in various fields.<br>
+        
+        4. <i>Resources and Facilities</i>: Ivy League institutions typically have top-notch facilities, libraries, and research centers, providing students with exceptional resources.<br>
+        
+        5. <i>Global Recognition</i>: Ivy League degrees are recognized worldwide, enhancing one's credentials and marketability in the global job market.<br>
+        
+        6. <i>Diverse Learning Environment</i>: These universities attract a diverse student body, fostering a rich and multicultural learning experience.<br>
+        
+        7. <i>Leadership and Innovation</i>: Many Ivy League alumni have gone on to become leaders in their respective fields, contributing to advancements in various industries.</p>
+</body>
+</html>
+
+
+CONTACT:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Info</title>
+    <style>
+        body{
+            background-color:cornsilk;
+        }
+        header{
+            background-color:burlywood;
+        }
+        h2{
+            color: indianred;
+        }
+    </style>
+</head>
+<body>
+    <center><h1 class="heading">Owners and developers</h1></center>
+    <header>
+    <center><h1>The Code Rangers</h1></center>
+    </header>
+    <ul>
+    <li><h2>Janhavi Vaidya <br>Email: vaidyajs@rknec.edu</h2></li>
+    <li><h2>Ishwari Moroney <br>Email: moroneyip@rknec.edu</h2></li>
+    <li><h2>Shreeya Dixit <br>Email: dixitsr@rknec.edu</h2></li>
+    </ul>
+</body>
+</html>
+
+
+LOGIN:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login or Register - UNIGUIDE</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa; /* Adjust background color as needed */
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff; /* Adjust header background color as needed */
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #007bff; /* Adjust navigation background color as needed */
+            color: #ffffff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h1, h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        form {
+            margin-top: 20px;
+            max-width: 400px; /* Adjust form width as needed */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #007bff;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>UNIGUIDE</h1>
+    </header>
+
+    
+
+    <main>
+
+        <section id="login-form">
+            <h2>Login</h2>
+            <form action="/login" method="post">
+                <label for="login-email">Email:</label>
+                <input type="email" id="login-email" name="login-email" required>
+
+                <label for="login-password">Password:</label>
+                <input type="password" id="login-password" name="login-password" required>
+
+                <button type="submit">Login</button>
+            </form>
+        </section>
+
+        <div class="or-divider"><center><b>Haven't Registered yet ? Register Here</b></center></div>
+
+        <section id="register-form">
+            <h2>Register</h2>
+            <form action="/register" method="post">
+                <label for="register-name">Your Name:</label>
+                <input type="text" id="register-name" name="register-name" required>
+
+                <label for="register-email">Email:</label>
+                <input type="email" id="register-email" name="register-email" required>
+
+                <label for="register-password">Password:</label>
+                <input type="password" id="register-password" name="register-password" required>
+
+                <button type="submit">Register</button>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>
+
+
+FEEDBACK:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Feedback</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h1, h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #007bff;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #4c54c7;
+        }
+
+        
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><img src="feedback.jpg" height="200px" width="450px"></h1>
+    </header>
+
+    
+   
+    <main>
+
+        <section id="feedback-form">
+            <h2>Provide Your Feedback</h2>
+            <form action="/submit-feedback" method="post">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="feedback">Feedback:</label>
+                <textarea id="feedback" name="feedback" rows="4" required></textarea>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>
+
+
+STANFORD:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stanford University - Scholarships</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #007bff;
+            color: #ffffff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #871f1f;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+#rcorners1 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners2 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners3 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><img src="stanford_photo.jpg" ></h1>
+    </header>
+
+    <ul>
+        <li><a class="active" href="uniguide.html">Home</a></li>
+        <li><a href="https://www.stanford.edu/">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="uniguide.html">About</a></li>
+    </ul>
+
+    <main>
+
+        <section id="about-stanford">
+            <h2>About Stanford University</h2>
+            <p>Stanford University is a private research university located in Stanford, California. Founded in 1885, Stanford is known for its academic strength, wealth, proximity to Silicon Valley, and ranking as one of the world's top universities.</p>
+            
+        </section>
+
+         <div class="scholarship-container">
+            <h2>Scholarships at Stanford</h2>
+            <p>Stanford University offers a variety of scholarships to support students in their academic journey. These scholarships aim to recognize and reward outstanding achievements in academics, leadership, and community involvement.</p>
+            
+            <p id="rcorners1"><b>Presidential Scholarship:</b>Awarded to exceptional students with a strong academic record and leadership qualities.</p>
+            <p id="rcorners2"><b>Engineering Excellence Scholarship:</b>Given to outstanding students pursuing degrees in engineering fields.</p>
+            <p id="rcorners3"><b>Global Citizenship Grant:</b> Supports students engaged in impactful community service and global outreach projects.</p>
+                
+        
+            
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
+HARVARD:<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvard University</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #fafdff;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #007bff;
+            color: #ffffff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h1, h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #871f1f;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+#rcorners1 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners2 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners3 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><img src="harvard_photo.jpg"></h1>
+    </header>
+
+    <ul>
+        <li><a class="active" href="uniguide.html">Home</a></li>
+        <li><a href="https://www.harvard.edu/">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="uniguide.html">About</a></li>
+    </ul>
+
+    <main>
+
+        <section id="university-info">
+            <h2>About Harvard University</h2>
+            <p>Harvard University is a renowned Ivy League institution located in Cambridge, Massachusetts. Founded in 1636, it is the oldest university in the United States and has a rich history of academic excellence, innovation, and leadership.</p>
+            <p>Harvard offers a diverse range of undergraduate and graduate programs across various disciplines, providing students with exceptional educational opportunities.</p>
+        </section>
+
+        <div class="scholarship-container">
+            <h2>Scholarships at Harvard</h2>
+            <p>Harvard University is committed to making education accessible to talented individuals from diverse backgrounds. Some of the scholarships offered include:</p>
+
+            <p id="rcorners1"><b>Harvard College Scholarship:</b>Need-based financial aid to cover tuition, fees, and living expenses.</p>
+            <p id="rcorners2"><b>Merit-Based Scholarships:</b> Awards recognizing outstanding academic, artistic, or athletic achievements.</p>
+            <p id="rcorners3"><b>Endowed Scholarships:</b> Generously funded scholarships supported by donors to assist students in various fields of study.</p>
+         </div>
+
+    </main>
+
+</body>
+</html>
+
+
+PRINCETON:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Princeton University - Scholarships</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #343a40;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #007bff;
+            color: #ffffff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+          
+        }
+
+        h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #d5621b;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+#rcorners1 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners2 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners3 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+    </style>
+</head>
+<body>
+    <section id="logo">
+        <img src="princeton_photo.jpg" alt="Princeton University Logo">
+    </section>
+    
+    <ul>
+        <li><a class="active" href="uniguide.html">Home</a></li>
+        <li><a href="https://www.princeton.edu/">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="uniguide.html">About</a></li>
+    </ul>
+   
+
+    <main>
+
+        
+
+        <section id="about-princeton">
+            <h2>About Princeton University</h2>
+            <p>Princeton University, located in Princeton, New Jersey, is one of the oldest and most prestigious universities in the United States. Founded in 1746, Princeton is renowned for its academic excellence, world-class faculty, and beautiful campus.</p>
+        </section>
+
+        <div class="scholarship-conatiner">
+            <h2>Scholarships at Princeton</h2>
+            <p>Princeton University is committed to providing financial support to its students. Here are some of the scholarships offered:</p>
+
+            <p id="rcorners1"><b>The Princeton Prize in Race Relations:</b>Awarded to high school students who have had a significant positive impact on race relations in their schools or communities.</p>
+            <p id="rcorners2"><b>International Student Financial Aid:</b> Providing financial aid to ensure that students from around the world can attend Princeton.</p>
+            <p id="rcorners3"><b>Princeton Environmental Institute Fellowship:</b> Recognizes students actively involved in community service and civic engagement initiatives.</p>
+
+        
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
+YALE:<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yale University - Scholarships</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+           background-color: #ffffff;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+        #rcorners1 {
+        border-radius: 25px;
+        background: #abecfc;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+       #rcorners2 {
+        border-radius: 25px;
+        background: #abecfc;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+       #rcorners3 {
+        border-radius: 25px;
+        background: #abecfc;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+
+        
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #13114e;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><img src="yale_photo.jpg" alt="Yale University Logo"></h1>
+    </header>
+
+    <ul>
+        <li><a class="active" href="uniguide.html">Home</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="uniguide.html">About</a></li>
+    </ul>
+
+    <main>
+
+        <section id="logo">
+            
+        </section>
+
+        <section id="about-yale">
+            <h2>About Yale University</h2>
+            <p>Yale University, located in New Haven, Connecticut, is one of the oldest and most prestigious universities in the United States. Established in 1701, Yale is known for its distinguished faculty, historic campus, and commitment to fostering intellectual growth and leadership.</p>
+        </section>
+
+        <div class="scholarship-container">
+            <h2>Scholarships at Yale</h2>
+            <p>Yale University offers various scholarships to support students in their academic endeavors. These scholarships are designed to recognize academic excellence, leadership potential, and contributions to the community.</p>
+    
+                
+                 <p id="rcorners1"><b>Eli Whitney Scholarship:</b>Supporting non-traditional students returning to higher education.</p>
+                 <p id="rcorners2"><b>Yale Science and Engineering Award:</b>Recognizing outstanding achievement in science and engineering disciplines.</p>
+                 <p id="rcorners3"><b>Community Impact Scholarship:</b> Awarded to students dedicated to making a positive impact through community service and leadership.</p>
+                
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
+COLUMBIA:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Columbia University - Fu Foundation School of Engineering</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+       
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h1, h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #2b3785;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+#rcorners1 {
+        border-radius: 25px;
+        background: #83a6b4;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners2 {
+        border-radius: 25px;
+        background: #83a6b4;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners3 {
+        border-radius: 25px;
+        background: #83a6b4;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><img src="columbia_photo.jpg" ></h1>
+    </header>
+
+    <ul>
+        <li><a class="active" href="uniguide.html">Home</a></li>
+        <li><a href="https://www.columbia.edu/">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="uniguide.html">About</a></li>
+    </ul>
+
+    <main>
+
+        <section id="school-info">
+            <h2>About the Fu Foundation School of Engineering</h2>
+            <p>The Fu Foundation School of Engineering and Applied Science at Columbia University is a leading institution in the field, dedicated to advancing engineering knowledge and fostering innovation. Offering a diverse range of programs, it prepares students for impactful careers in engineering and applied sciences.</p>
+        </section>
+
+        <div class="scholarship-conatiner">
+            <h2>Scholarships at Fu Foundation School of Engineering</h2>
+            <p>The school is committed to supporting students in their academic pursuits. Here are some of the scholarships offered:</p>
+
+            <p id="rcorners1"><b>Dean's Scholarship:</b>Merit-based scholarship awarded to students with exceptional academic achievements and leadership.</p>
+            <p id="rcorners2"><b>Engineering Diversity Award:</b>Designed to support students from underrepresented backgrounds pursuing engineering studies.</p>
+            <p id="rcorners3"><b>Research Fellowships:</b>Opportunities for students to engage in cutting-edge research projects under the guidance of esteemed faculty.</p>
+             
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
+PENN:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University of Pennsylvania - Scholarships</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #871f1f;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+#rcorners1 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners2 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners3 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1> <img src="penn_photo.jpg" alt="University of Pennsylvania Logo"></h1>
+    </header>
+    <ul>
+        <li><a class="active" href="uniguide.html">Home</a></li>
+        <li><a href="https://www.psu.edu/">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="uniguide.html">About</a></li>
+    </ul>
+    
+
+    <main>
+
+        
+        <section id="about-penn">
+            <h2>About the University of Pennsylvania</h2>
+            <p>The University of Pennsylvania, commonly known as Penn, is a prestigious Ivy League institution located in Philadelphia, Pennsylvania. Established in 1740, Penn is recognized for its rigorous academics, distinguished faculty, and vibrant campus community.</p>
+        </section>
+
+        <div class="scholarship-container">
+            <h2>Scholarships at Pennsylvania</h2>
+            <p>The University of Pennsylvania offers various scholarships to support students in their educational journey. These scholarships are designed to acknowledge academic excellence, leadership skills, and contributions to the community.</p>
+            
+            <p id="rcorners1"><b>Benjamin Franklin Scholars Program:</b>A prestigious scholarship for academically talented students with a passion for interdisciplinary studies.</p>
+            <p id="rcorners2"><b>Wharton Undergraduate Financial Aid:</b>Need-based financial aid for students pursuing business and finance studies at the Wharton School.</p>
+            <p id="rcorners3"><b>Community Engagement Scholarship:</b> Recognizes students actively involved in community service and civic engagement initiatives.</p>
+
+           
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
+CORNELL:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cornell University - Scholarships</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+       
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #871f1f;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+#rcorners1 {
+        border-radius: 25px;
+        background: #e5c7c7;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+       #rcorners2 {
+        border-radius: 25px;
+        background: #e5c7c7;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+       #rcorners3 {
+        border-radius: 25px;
+        background: #e5c7c7;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+    </style>
+</head>
+<body>
+
+    <header>
+        <section id="logo">
+            <img src="cornell_photo.jpg" alt="Cornell University Logo">
+        </section>
+    </header>
+    <ul>
+        <li><a class="active" href="uniguide.html">Home</a></li>
+        <li><a href="https://www.cornell.edu/">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="uniguide.html">About</a></li>
+    </ul>
+   
+
+    <main>
+
+        
+
+        <section id="about-cornell">
+            <h2>About Cornell University</h2>
+            <p>Cornell University, located in Ithaca, New York, is a prestigious Ivy League institution founded in 1865. Known for its commitment to research, diversity, and academic excellence, Cornell provides a vibrant and inclusive learning environment.</p>
+        </section>
+
+        <div class="scholarship-container">
+            <h2>Scholarships at Cornell</h2>
+            <p>Cornell University offers a variety of scholarships to support students in their educational pursuits. These scholarships aim to recognize achievement, foster diversity, and provide financial assistance to deserving students.</p>
+            
+                <p id="rcorners1"><b>Ezra Cornell Scholarship:</b>Awarded to outstanding undergraduate students with exceptional academic records.</p>
+                 <p id="rcorners2"><b>Cornell Commitment:</b>A comprehensive financial aid initiative to make Cornell affordable for all admitted students.</p>
+                 <p id="rcorners3"><b>Engineering Diversity Scholarship:</b> Promoting diversity in the field of engineering by supporting underrepresented students.</p>
+                
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
+MIT:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Massachusetts Institute of Technology - Scholarships</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #343a40;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #871f1f;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+#rcorners1 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners2 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+#rcorners3 {
+        border-radius: 25px;
+        background: #f5bb9e;
+        padding: 20px; 
+        width: 200px;
+        height: 150px;  
+       }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><img src="mit_photo.jpg" alt="Massachusetts Institute of Technology Logo"></h1>
+    </header>
+
+    <ul>
+        <li><a class="active" href="uniguide.html">Home</a></li>
+        <li><a href="https://www.mit.edu/">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="uniguide.html">About</a></li>
+    </ul>
+
+    <main>
+
+        
+
+        <section id="about-mit">
+            <h2>About MIT</h2>
+            <p>The Massachusetts Institute of Technology (MIT) is a world-renowned research university located in Cambridge, Massachusetts. Founded in 1861, MIT is known for its cutting-edge research, innovative programs, and a commitment to advancing knowledge in science, technology, and other fields.</p>
+        </section>
+
+        <div class="scholarship-conatiner">
+            <h2>Scholarships at MIT</h2>
+            <p>MIT offers a range of scholarships to support students in their academic pursuits. These scholarships are designed to recognize exceptional talent, foster diversity, and provide financial assistance to deserving students.</p>
+
+            <p id="rcorners1"><b>Merrill Presidential Scholars Program:</b>Recognizing outstanding academic achievement, leadership, and community service.</p>
+            <p id="rcorners2"><b>MIT Diversity Scholars Program:</b> Promoting diversity and inclusion by supporting students from underrepresented backgrounds.</p>
+            <p id="rcorners3"><b>Future of Technology Scholarship:</b> Awarded to students demonstrating exceptional innovation and contributions to technology.</p>
+       
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
+CSS:
+.h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+nav {
+    background-color: #444;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #333;
+}
+
+p {
+    color: #555;
+    line-height: 1.5;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Logo Styles */
+#logo {
+    position: absolute;
+    top: 10px; /* Adjust the top value based on your preference */
+    left: 10px; /* Adjust the left value based on your preference */
+}
+nav {
+    background-color: #444;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+
+
+

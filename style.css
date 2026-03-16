@@ -1,0 +1,92 @@
+body {
+    background-color: #f8f9fa; /* Light background color */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #495057; /* Text color */
+}
+
+header {
+    background-color: #007bff; /* Header background color */
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #343a40; /* Navigation background color */
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #6c757d; /* Hover effect for navigation links */
+}
+
+main {
+    background-color: #ffffff; /* Main content background color */
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); /* Box shadow for a subtle lift */
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #343a40;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.login-section {
+    background-color: #6c757d; /* Login section background color */
+    color: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); /* Box shadow for login section */
+}
+
+.login-section form {
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.login-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.login-section input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.login-section input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+}
+
+.login-section input[type="submit"]:hover {
+    background-color: #0056b3; /* Hover effect for submit button */
+}

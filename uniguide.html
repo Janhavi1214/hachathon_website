@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniGuide</title>
+    <link rel="style" href="uniguide.css">
+    <style>
+        ul.up{
+            text-align: center;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        div {
+            display: flex;
+            align-items: center;
+        }
+
+        header {
+            margin-right: 10px; 
+        }
+
+        .name h1 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            color:white;
+        }
+
+        body{
+            background-color: black;
+            width: 100%;
+        }
+        .slideshow-container {
+            
+            position: absolute;
+            margin: auto;
+            text-align: center;
+        }
+
+        .aboutus-container{
+            text-align: left;
+
+        }
+        h1{
+            text-align: center;
+            color: white;
+            font-size:xx-large;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .mySlides {
+            display: none;
+        }
+
+        div {
+            width: 100%;
+        }
+        .logo-img {
+            position: absolute;
+            top: 50px;
+            float:left;
+
+        }
+        header{
+            background-color: cornsilk;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            background-color:black;
+            color: #fff;
+            padding: 10px;
+        
+        }
+
+        nav {
+            background-color:bisque;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color:white;
+            text-align: right;
+        }
+
+        p {
+            color:#fff;
+            line-height: 1.5;
+        }
+
+        ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+        #logo {
+            position: absolute;
+            top: 10px; 
+            left: 10px; 
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div>
+        <div>
+            <header><img src="LOGOSSSS.jpg" width="250px" height="250px"></header>
+        </div>
+    <div class="name">
+    <h1>UNIGUIDE</h1>
+    </div>
+    </div>
+    
+    <ul id="up">
+        <center>
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="college.html">Colleges</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#aboutus-container">About</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+    </center>
+    </ul>
+    <main>
+        
+        
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <img src="harvard.png" alt="Slide 1" >
+            </div>
+
+            <div class="mySlides fade">
+                <img src="yale.png" alt="Slide 2">
+            </div>
+
+            <div class="mySlides fade">
+                <img src="princeton.png" alt="Slide 3">
+            </div>
+            
+            <div class="mySlides fade">
+                <img src="cornell.png" alt="Slide 1">
+            </div>
+            <div class="mySlides fade">
+                <img src="penn.png" alt="Slide 1">
+            </div>
+            
+            <div class="mySlides fade">
+                <img src="mit.png" alt="Slide 1">
+            </div>
+
+            <div class="aboutus-container" id="aboutus-container">
+            <p><i><b>ABOUT US</b></i><br>
+                Welcome to Uniguide, where we are dedicated to helping aspiring 
+               students achieve their goals of pursuing a master's degree. Our mission 
+               is to provide comprehensive guidance and resources for university entrance 
+               exam preparation, insights about various universities, and assistance throughout
+               the admission process.At UniGuide, we understand that the journey to 
+               pursuing higher education can be challenging, and we are here to make that journey 
+               smoother for you. Whether you're preparing for entrance exams, seeking information 
+               about universities, or navigating the admission process, our platform is designed to 
+               support you at every step.
+               Our team of experts is committed to providing accurate and up-to-date information 
+               about university programs, admission requirements, and exam preparation strategies. 
+               We believe in empowering students with the knowledge and resources they need to make 
+               informed decisions about their academic futures.Explore our services, 
+               take advantage of our exam preparation resources, and let us guide you on the 
+               path to success. Your educational journey begins here at uniguide!</p>
+        
+            </div>
+    </main>
+
+
+
+    
+
+    <script>
+
+
+        var slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            var i;
+            var slides = document.getElementsByClassName("mySlides");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 3000); 
+        }
+    </script>
+    
+</body>
+</html>
